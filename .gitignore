@@ -1,0 +1,12 @@
+# Compiled program
+mp3tag
+mp3tag.exe
+
+# Object files
+*.o
+
+# Temporary MP3 created during editing
+temp.mp3
+
+# Local sample audio
+*.mp3
